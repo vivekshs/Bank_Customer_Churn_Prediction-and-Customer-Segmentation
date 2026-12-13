@@ -157,15 +157,20 @@ Based on the exploratory findings:
 
 *These are exploratory insights and do not establish causal relationships.*
 
+
 ## 🚀 Future Work
 
-- Complete feature engineering and categorical encoding.
-- Apply appropriate feature scaling.
-- Perform statistical hypothesis testing.
-- Build machine learning classification models.
-- Evaluate models using accuracy, precision, recall, F1-score, and ROC-AUC.
-- Perform feature importance analysis.
-- Develop a Streamlit application for interactive churn prediction.
+- Perform statistical hypothesis testing to validate the relationships identified during EDA.
+- Build baseline machine learning classification models.
+- Train and compare multiple algorithms such as Logistic Regression, Decision Tree, Random Forest, XGBoost, and other suitable classifiers.
+- Handle class imbalance using appropriate techniques if required.
+- Perform hyperparameter tuning to optimize model performance.
+- Evaluate models using Accuracy, Precision, Recall, F1-score, ROC-AUC, and Confusion Matrix.
+- Perform feature importance analysis to identify the key factors influencing customer churn.
+- Apply model explainability techniques such as SHAP to interpret predictions.
+- Deploy the best-performing model using Streamlit.
+- Build an interactive dashboard to visualize customer churn insights and predictions.
+
 
 ## 👨‍💻 Author
 
